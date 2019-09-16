@@ -4,25 +4,41 @@
 
 * [Object-relational mapping (with associations/keys) ](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_keys/)
 
+## BX13
+
+* [Least-change lenses specification](https://github.com/nmacedo/MSV/tree/master/Algorithms/LC-Lenses/)
+
 ## BX14
 
 [Towards a framework for multi-directional model transformations](http://nmacedo.github.io/pubs.html#bx14)
 
 * [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
 
+## F1000R15
+
+[An ORCID-based synchronization framework for a national CRIS ecosystem](http://nmacedo.github.io/pubs.html#f1000r15)
+
+* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
+
 ## FASE13
 
 [Implementing QVT-R bidirectional model transformations using Alloy](http://nmacedo.github.io/pubs.html#fase13)
 
-* [Object-relational mapping (without associations/keys) ](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
+* [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
 
-## PhD
+## INESCTEC15
+
+[PTCRISync specification: An ORCID-based synchronization framework for PTCRIS](http://nmacedo.github.io/pubs.html#inesctec15)
+
+* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
+
+## PhD14
 
 [A relational approach to bidirectional transformation](http://nmacedo.github.io/pubs.html#phd14)
 
 * [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)
 * [Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)
-* [Object-relational mapping (without associations/keys) ](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
+* [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
 * [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
 
 ## SoSyM16
@@ -31,4 +47,4 @@
 
 * [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)
 * [Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)
-* [Object-relational mapping (without associations/keys) ](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
+* [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
