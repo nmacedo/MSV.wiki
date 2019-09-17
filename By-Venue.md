@@ -6,6 +6,8 @@
 
 ## BX13
 
+[Composing least-change lenses](http://nmacedo.github.io/pubs.html#eceasst13)
+
 * [Least-change lenses specification](https://github.com/nmacedo/MSV/tree/master/Algorithms/LC-Lenses/)
 
 ## BX14
@@ -16,13 +18,9 @@
 
 ## CONFENIS17
 
+[Checking the correctness of what-if scenarios](http://nmacedo.github.io/pubs.html#confenis17)
+
 * [OLAP Cube Usage Preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
-
-## F1000R15
-
-[An ORCID-based synchronization framework for a national CRIS ecosystem](http://nmacedo.github.io/pubs.html#f1000r15)
-
-* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
 
 ## FASE13
 
@@ -31,6 +29,8 @@
 * [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
 
 ## FASE15
+
+[Exploring scenario exploration](http://nmacedo.github.io/pubs.html#fase15)
 
 * [I Am My Own Grandpa (Alloy)](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/)
 
@@ -42,7 +42,15 @@
 
 ## MEDI16
 
+[Towards a formal validation of ETL patterns behavior](http://nmacedo.github.io/pubs.html#medi16)
+
 * [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/)
+
+## ORCID-CASRAI15
+
+[An ORCID-based synchronization framework for a national CRIS ecosystem](http://nmacedo.github.io/pubs.html#f1000r15)
+
+* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
 
 ## PhD14
 
