@@ -9,6 +9,11 @@
 
 * [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
 
+## Data Warehousing
+
+* [OLAP Cube Usage Preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
+* [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/)
+
 ## MDE
 
 * [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)
@@ -20,6 +25,17 @@
 ## Multidirectional Transformation
 
 * [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
+
+## Rich Behaviour
+
+* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
+
+## Rich Structure
+
+* [I Am My Own Grandpa (Alloy)](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/)
+* [OLAP Cube Usage Preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
+* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
+* [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/)
 
 ## Synchronization
 
