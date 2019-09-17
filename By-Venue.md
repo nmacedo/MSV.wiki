@@ -14,6 +14,10 @@
 
 * [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
 
+## CONFENIS17
+
+* [OLAP Cube Usage Preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
+
 ## F1000R15
 
 [An ORCID-based synchronization framework for a national CRIS ecosystem](http://nmacedo.github.io/pubs.html#f1000r15)
@@ -26,11 +30,19 @@
 
 * [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
 
+## FASE15
+
+* [I Am My Own Grandpa (Alloy)](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/)
+
 ## INESCTEC15
 
 [PTCRISync specification: An ORCID-based synchronization framework for PTCRIS](http://nmacedo.github.io/pubs.html#inesctec15)
 
 * [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
+
+## MEDI16
+
+* [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/)
 
 ## PhD14
 
