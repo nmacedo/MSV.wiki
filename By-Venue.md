@@ -1,3 +1,9 @@
+# Research
+
+## ABZ18
+
+* [Hybrid ERTMS/ETCS Level 3](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/)
+
 ## ASE13
 
 [Model repair and transformation with Echo](http://nmacedo.github.io/pubs.html#ase13)
@@ -20,7 +26,12 @@
 
 [Checking the correctness of what-if scenarios](http://nmacedo.github.io/pubs.html#confenis17)
 
-* [OLAP Cube Usage Preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
+* [OLAP Cube usage preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
+
+## Corr16
+
+* [Hotel room locking system (fixed configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)
+* [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)
 
 ## FASE13
 
@@ -32,7 +43,14 @@
 
 [Exploring scenario exploration](http://nmacedo.github.io/pubs.html#fase15)
 
-* [I Am My Own Grandpa (Alloy)](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/)
+* [I am my own grandpa (Alloy)](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/)
+
+## FSE16
+
+* [Elevator system SPL](https://github.com/nmacedo/MSV/tree/master/Systems/ElevatorSPL/)
+* [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)
+* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
+* [Spanning tree algorithm ](https://github.com/nmacedo/MSV/tree/master/Algorithms/SpanningTree/)
 
 ## INESCTEC15
 
@@ -68,3 +86,17 @@
 * [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)
 * [Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)
 * [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
+
+# Teaching
+
+## BestStudents
+
+* [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
+
+## EM15/16
+
+* [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
+* [Generalized Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/PetersonN/)
+* [Heavy chair problem](https://github.com/nmacedo/MSV/tree/master/Puzzles/HeavyChair/)
+* [Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/Peterson/)
+* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
