@@ -34,6 +34,8 @@
 
 Best Students in the University of Minho programme 2017
 
+### Example models
+
 * [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
 
 ## CONFENIS17
@@ -56,6 +58,8 @@ Best Students in the University of Minho programme 2017
 ## EM15/16
 
 Especificação e Modelação 2015/16
+
+### Example models
 
 * [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
 * [Heavy chair problem](https://github.com/nmacedo/MSV/tree/master/Puzzles/HeavyChair/)
@@ -91,10 +95,10 @@ Especificação e Modelação 2015/16
 
 ### Benchmarks
 
-* Elevator SPL [[Electrum](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Systems/ElevatorSPL/elevator_spl_preds.ele)]
-* Hotel [[Electrum](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Systems/HotelLocking/HotelVar.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Systems/HotelLocking/HotelVar.tla)]
-* Ring Leader [[Electrum](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Algorithms/RingLeader/ring.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Algorithms/RingLeader/Ring.tla)]
-* Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Algorithms/SpanningTree/span_tree.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/a5b3d7d44cc80207b82b0b5fa2b24acebd9b0c4f/Algorithms/SpanningTree/SpanTree.tla)]
+* Elevator SPL [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Systems/ElevatorSPL/elevator_spl_preds.ele)]
+* Hotel [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Systems/HotelLocking/HotelVar.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Systems/HotelLocking/HotelVar.tla)]
+* Ring Leader [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/RingLeader/ring.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/RingLeader/Ring.tla)]
+* Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/SpanningTree/span_tree.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/SpanningTree/SpanTree.tla)]
 
 ## INESCTEC15
 
