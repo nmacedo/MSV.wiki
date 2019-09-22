@@ -65,7 +65,6 @@ Models in the [Electrum](http://haslab.github.io/Electrum/) specification langua
 Models for the [NuSMV](nusmv.fbk.eu/NuSMV/userman/v25/nusmv.pdf) model checker, an extension to the SMV symbolic model checker based on BDDs. Tested under [NuSMV](http://nusmv.fbk.eu/) 2.5 (and [nuXmv](https://nuxmv.fbk.eu/) 1.0). Models and specifications are contained in `.smv` files, and in general can be verified in batch mode (every specification is checked).
 
 * [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
-* [Generalized Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/PetersonN/)
 * [Heavy chair problem](https://github.com/nmacedo/MSV/tree/master/Puzzles/HeavyChair/)
 * [Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/Peterson/)
 * [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
@@ -75,7 +74,6 @@ Models for the [NuSMV](nusmv.fbk.eu/NuSMV/userman/v25/nusmv.pdf) model checker, 
 Models in the [TLA+](http://research.microsoft.com/en-us/um/people/lamport/tla/book-02-08-08.pdf) specification language. Unless otherwise stated, models are tested under the model checker [TLC](http://research.microsoft.com/en-us/um/people/lamport/tla/tlc.html) 2.07 (and TLA Toolbox 1.5.1). Models and specifications are contained in `.tla` files, accompanied by `.cfg` configuration files that provide verification instructions to TLC or `.toolbox` directories for the Toolbox.
 
 * [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
-* [Generalized Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/PetersonN/)
 * [Heavy chair problem](https://github.com/nmacedo/MSV/tree/master/Puzzles/HeavyChair/)
 * [Hotel room locking system (fixed configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)
 * [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)
