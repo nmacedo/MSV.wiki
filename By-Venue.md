@@ -1,3 +1,5 @@
+# Research
+
 ## ABZ18a
 
 [Validating the Hybrid ERTMS/ETCS Level 3 concept with Electrum](http://nmacedo.github.io/pubs.html#abz18a)
@@ -30,14 +32,6 @@
 
 * [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
 
-## BestStudents17
-
-Best Students in the University of Minho programme 2017
-
-### Example models
-
-* [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
-
 ## CONFENIS17
 
 [Checking the correctness of what-if scenarios](http://nmacedo.github.io/pubs.html#confenis17)
@@ -54,17 +48,6 @@ Best Students in the University of Minho programme 2017
 
 * [Hotel room locking system (fixed configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)
 * [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)
-
-## EM15/16
-
-Especificação e Modelação 2015/16
-
-### Example models
-
-* [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
-* [Heavy chair problem](https://github.com/nmacedo/MSV/tree/master/Puzzles/HeavyChair/)
-* [Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/Peterson/)
-* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
 
 ## FASE13
 
@@ -152,3 +135,24 @@ Especificação e Modelação 2015/16
 ### Benchmarks
 
 * CD2DBS [[Ecore](https://github.com/nmacedo/MSV/tree/sosym16/Systems/CD2DBS_simple/Resources/Synthetic)]
+
+# Education
+
+## BestStudents17
+
+Best Students in the University of Minho programme 2017
+
+### Example models
+
+* [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
+
+## EM15/16
+
+Especificação e Modelação 2015/16
+
+### Example models
+
+* [Fox, goose and bag of beans puzzle](https://github.com/nmacedo/MSV/tree/master/Puzzles/FarmerCrossing/)
+* [Heavy chair problem](https://github.com/nmacedo/MSV/tree/master/Puzzles/HeavyChair/)
+* [Peterson's mutual exclusion algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/Peterson/)
+* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
