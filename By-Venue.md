@@ -8,7 +8,7 @@
 | [MEDI16](http://nmacedo.github.io/pubs.html#medi16)             | [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/) |
 | [CONFENIS17](http://nmacedo.github.io/pubs.html#confenis17)     | [OLAP Cube usage preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/) | 
 | [ABZ18a](http://nmacedo.github.io/pubs.html#abz18a)             | [Hybrid ERTMS/ETCS Level 3](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/) | 
-| [STTT19](http://nmacedo.github.io/pubs.html#abz18a)             | [Hybrid ERTMS/ETCS Level 3](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/) | 
+| [STTT19](http://nmacedo.github.io/pubs.html#sttt19)             | [Hybrid ERTMS/ETCS Level 3](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/) | 
 
 
 | Venue | Examples | Benchmarks|
@@ -22,6 +22,8 @@
 | [SoSyM16](http://nmacedo.github.io/pubs.html#sosym16)       | [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)<br>[Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)<br>[Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/) | CD2DBS [[Ecore](https://github.com/nmacedo/MSV/tree/sosym16/Systems/CD2DBS_simple/Resources/Synthetic)] |
 | [CoRR16](http://nmacedo.github.io/pubs.html#corr16)         | [Hotel locking (fixed configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)<br>[Hotel locking (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)     | Hotel (fixed) [[Electrum](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)] [[TLA+](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)]<br>Hotel (free) [[Electrum](https://github.com/nmacedo/MSV/blob/master/Systems/HotelLocking/HotelVar.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/master/Systems/HotelLocking/HotelVar.tla)]           |
 | [ASE18](http://nmacedo.github.io/pubs.html#ase18)           | [Ring leader](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/) | Dijkstra [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Dijkstra/dijkstra.ele)]<br>ERTMS [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/CaseStudies/ERTMS/ertms_1A.ele)]<br>Firewire [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Firewire/firewire.ele)]<br>Hotel locking [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/HotelLocking/HotelVar.ele)]<br>Java types [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/JavaTypes/javatypes.ele)]<br>Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/SpanningTree/span_tree.ele)]<br>Ring leader [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/RingLeader/ring.ele)]
+| [ABZ18b](http://nmacedo.github.io/pubs.html#abz18b)           | [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/) | -- |
+| [FIDE18](http://nmacedo.github.io/pubs.html#fide18)           | [Hybrid ERTMS/ETCS Level 3 (simplified)](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/) | -- |
 
 
 # Education
