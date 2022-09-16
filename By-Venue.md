@@ -1,158 +1,26 @@
 # Research
 
-## ABZ18a
+| Venue | Formalization |
+|-------|---------------|
+| [BX13](http://nmacedo.github.io/pubs.html#eceasst13)            | [Least-change lenses specification](https://github.com/nmacedo/MSV/tree/master/Algorithms/LC-Lenses/) | 
+| [INESCTEC15](http://nmacedo.github.io/pubs.html#inesctec15)     | [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/) |
+| [ORCID-CASRAI15](http://nmacedo.github.io/pubs.html#inesctec15) | [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/) |
+| [MEDI16](http://nmacedo.github.io/pubs.html#medi16)             | [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/) |
+| [CONFENIS17](http://nmacedo.github.io/pubs.html#confenis17)     | [OLAP Cube usage preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/) | 
+
+| Venue | Examples | Benchmarks|
+|-------|----------|-----------|
+| [FASE13](http://nmacedo.github.io/pubs.html#fase13)         | [CD2DBS (simple)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/) | --           |
+| [ASE13](http://nmacedo.github.io/pubs.html#ase13)           | [CD2DBS (keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_keys/) | --           |
+| [PhD14](http://nmacedo.github.io/pubs.html#phd14)           | [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)<br>[Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)<br>[Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)<br>[SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/) | CD2DBS [[Ecore](https://github.com/nmacedo/MSV/tree/sosym16/Systems/CD2DBS_simple/Resources/Synthetic)] |
+| [BX14](http://nmacedo.github.io/pubs.html#bx14)             | [SPL development](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)     | --           |
+| [FASE15](http://nmacedo.github.io/pubs.html#fase15)         | [I am my own grandpa](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/) | --           |
+| [FSE16](http://nmacedo.github.io/pubs.html#fase16)          | [Elevator system SPL](https://github.com/nmacedo/MSV/tree/master/Systems/ElevatorSPL/)<br>[Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)<br>[Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)<br>[Spanning tree algorithm ](https://github.com/nmacedo/MSV/tree/master/Algorithms/SpanningTree/) | Elevator SPL [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Systems/ElevatorSPL/elevator_spl_preds.ele)]<br>Hotel [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Systems/HotelLocking/HotelVar.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Systems/HotelLocking/HotelVar.tla)]<br>Ring Leader [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/RingLeader/ring.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/RingLeader/Ring.tla)]<br>Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/SpanningTree/span_tree.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/SpanningTree/SpanTree.tla)] |
+| [SoSyM16](http://nmacedo.github.io/pubs.html#sosym16)       | [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)<br>[Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)<br>[Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/) | CD2DBS [[Ecore](https://github.com/nmacedo/MSV/tree/sosym16/Systems/CD2DBS_simple/Resources/Synthetic)] |
+| [CoRR16](http://nmacedo.github.io/pubs.html#corr16)         | [Hotel locking (fixed configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)<br>[Hotel locking (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)     | --           |
+| [ABZ18a](http://nmacedo.github.io/pubs.html#abz18a)         | [ERTMS](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/)           | --           |
+| [ASE18](http://nmacedo.github.io/pubs.html#ase18)           | [Ring leader](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/) | Dijkstra [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Dijkstra/dijkstra.ele)]<br>ERTMS [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/CaseStudies/ERTMS/ertms_1A.ele)]<br>Firewire [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Firewire/firewire.ele)]<br>Hotel locking [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/HotelLocking/HotelVar.ele)]<br>Java types [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/JavaTypes/javatypes.ele)]<br>Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/SpanningTree/span_tree.ele)]<br>Ring leader [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/RingLeader/ring.ele)]
 
-[Validating the Hybrid ERTMS/ETCS Level 3 concept with Electrum](http://nmacedo.github.io/pubs.html#abz18a)
-
-### Model
-
-* [Hybrid ERTMS/ETCS Level 3](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/)
-
-## ASE13
-
-[Model repair and transformation with Echo](http://nmacedo.github.io/pubs.html#ase13)
-
-## ASE18
-
-[The Electrum Analyzer: Model checking relational first-order temporal specifications](http://nmacedo.github.io/pubs.html#ase18)
-
-### Example models
-
-* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
-
-### Benchmarks
-
-* Dijkstra [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Dijkstra/dijkstra.ele)]
-* ERTMS [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/CaseStudies/ERTMS/ertms_1A.ele)]
-* Firewire [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Firewire/firewire.ele)]
-* Hotel room locking system [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/HotelLocking/HotelVar.ele)]
-* Javatypes [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/JavaTypes/javatypes.ele)]
-* Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/SpanningTree/span_tree.ele)]
-* Ring leader [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/RingLeader/ring.ele)]
-
-### Example models
-
-* [Object-relational mapping (with associations/keys) ](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_keys/)
-
-## BX13
-
-[Composing least-change lenses](http://nmacedo.github.io/pubs.html#eceasst13)
-
-### Model
-
-* [Least-change lenses specification](https://github.com/nmacedo/MSV/tree/master/Algorithms/LC-Lenses/)
-
-## BX14
-
-[Towards a framework for multi-directional model transformations](http://nmacedo.github.io/pubs.html#bx14)
-
-### Example models
-
-* [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
-
-## CONFENIS17
-
-[Checking the correctness of what-if scenarios](http://nmacedo.github.io/pubs.html#confenis17)
-
-### Model
-
-* [OLAP Cube usage preferences](https://github.com/nmacedo/MSV/tree/master/CaseStudies/OLAPUsagePrefs/)
-
-## CoRR16
-
-[Alloy meets TLA+: An exploratory study](http://nmacedo.github.io/pubs.html#corr16)
-
-### Example models
-
-* [Hotel room locking system (fixed configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking_fixcfg/)
-* [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)
-
-## FASE13
-
-[Implementing QVT-R bidirectional model transformations using Alloy](http://nmacedo.github.io/pubs.html#fase13)
-
-### Example models
-
-* [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
-
-## FASE15
-
-[Exploring scenario exploration](http://nmacedo.github.io/pubs.html#fase15)
-
-### Example models
-
-* [I am my own grandpa (Alloy)](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/)
-
-## FSE16
-
-[Lightweight specification and analysis of dynamic systems with rich configurations](http://nmacedo.github.io/pubs.html#fse16)
-
-### Example models
-
-* [Elevator system SPL](https://github.com/nmacedo/MSV/tree/master/Systems/ElevatorSPL/)
-* [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/)
-* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
-* [Spanning tree algorithm ](https://github.com/nmacedo/MSV/tree/master/Algorithms/SpanningTree/)
-
-### Benchmarks
-
-* Elevator SPL [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Systems/ElevatorSPL/elevator_spl_preds.ele)]
-* Hotel [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Systems/HotelLocking/HotelVar.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Systems/HotelLocking/HotelVar.tla)]
-* Ring Leader [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/RingLeader/ring.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/RingLeader/Ring.tla)]
-* Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/SpanningTree/span_tree.ele)] [[TLA+](https://github.com/nmacedo/MSV/blob/fse16/Algorithms/SpanningTree/SpanTree.tla)]
-
-## INESCTEC15
-
-[PTCRISync specification: An ORCID-based synchronization framework for PTCRIS](http://nmacedo.github.io/pubs.html#inesctec15)
-
-### Model
-
-* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
-
-## MEDI16
-
-[Towards a formal validation of ETL patterns behavior](http://nmacedo.github.io/pubs.html#medi16)
-
-### Model
-
-* [Slowly changing dimension ETL pattern](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ETL_SCD/)
-
-## ORCID-CASRAI15
-
-[An ORCID-based synchronization framework for a national CRIS ecosystem](http://nmacedo.github.io/pubs.html#f1000r15)
-
-### Model
-
-* [PTCRISync synchronization framework](https://github.com/nmacedo/MSV/tree/master/CaseStudies/PTCRISync/)
-
-## PhD14
-
-[A relational approach to bidirectional transformation](http://nmacedo.github.io/pubs.html#phd14)
-
-### Example models
-
-* [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)
-* [Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)
-* [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
-* [SPL development (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/FM2CF/)
-
-### Benchmarks
-
-* CD2DBS [[Ecore](https://github.com/nmacedo/MSV/tree/sosym16/Systems/CD2DBS_simple/Resources/Synthetic)]
-
-## SoSyM16
-
-[Least-change bidirectional model transformation with QVT-R and ATL](http://nmacedo.github.io/pubs.html#sosym16)
-
-### Example models
-
-* [Company human resources synchronization (minimal)](https://github.com/nmacedo/MSV/tree/master/Systems/Company_minimal/)
-* [Expand/collapse hierarchical state machines](https://github.com/nmacedo/MSV/tree/master/Systems/HSM2NHSM/)
-* [Object-relational mapping (without associations/keys)](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_simple/)
-
-### Benchmarks
-
-* CD2DBS [[Ecore](https://github.com/nmacedo/MSV/tree/sosym16/Systems/CD2DBS_simple/Resources/Synthetic)]
 
 # Education
 
