@@ -12,6 +12,24 @@
 
 [Model repair and transformation with Echo](http://nmacedo.github.io/pubs.html#ase13)
 
+## ASE18
+
+[The Electrum Analyzer: Model checking relational first-order temporal specifications](http://nmacedo.github.io/pubs.html#ase18)
+
+### Example models
+
+* [Ring leader election algorithm](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/)
+
+### Benchmarks
+
+* Dijkstra [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Dijkstra/dijkstra.ele)]
+* ERTMS [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/CaseStudies/ERTMS/ertms_1A.ele)]
+* Firewire [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Firewire/firewire.ele)]
+* Hotel room locking system [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/HotelLocking/HotelVar.ele)]
+* Javatypes [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/JavaTypes/javatypes.ele)]
+* Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/SpanningTree/span_tree.ele)]
+* Ring leader [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/RingLeader/ring.ele)]
+
 ### Example models
 
 * [Object-relational mapping (with associations/keys) ](https://github.com/nmacedo/MSV/tree/master/Systems/CD2DBS_keys/)
