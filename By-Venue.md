@@ -24,6 +24,7 @@
 | [ASE18](http://nmacedo.github.io/pubs.html#ase18)           | [Ring leader](https://github.com/nmacedo/MSV/tree/master/Algorithms/RingLeader/) | Dijkstra [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Dijkstra/dijkstra.ele)]<br>ERTMS [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/CaseStudies/ERTMS/ertms_1A.ele)]<br>Firewire [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/Firewire/firewire.ele)]<br>Hotel locking [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/HotelLocking/HotelVar.ele)]<br>Java types [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Systems/JavaTypes/javatypes.ele)]<br>Span tree [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/SpanningTree/span_tree.ele)]<br>Ring leader [[Electrum](https://github.com/nmacedo/MSV/blob/ase18/Algorithms/RingLeader/ring.ele)]
 | [ABZ18b](http://nmacedo.github.io/pubs.html#abz18b)           | [Hotel room locking system (free configurations)](https://github.com/nmacedo/MSV/tree/master/Systems/HotelLocking/) | -- |
 | [FIDE18](http://nmacedo.github.io/pubs.html#fide18)           | [Hybrid ERTMS/ETCS Level 3 (simplified)](https://github.com/nmacedo/MSV/tree/master/CaseStudies/ERTMS/) | -- |
+| [SETTA19](http://nmacedo.github.io/pubs.html#setta19)           | [Alloy4Fun derivation trees](https://github.com/nmacedo/MSV/tree/master/CaseStudies/Alloy4Fun/) | Own Grandpa [[Colorful Alloy](https://github.com/nmacedo/MSV/tree/master/Puzzles/OwnGrandpa/OwnGrandpa_variants.als)] |
 
 
 # Education
